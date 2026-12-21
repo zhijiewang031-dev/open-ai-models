@@ -30,7 +30,7 @@ python models.py speech sample.wav
 运行示例优先读取 revisions.json。尚未生成时，在线检查所选模型并使用本次查询到的版本。每周检查仅验证元数据，不评估模型效果。若要回退版本，可恢复此前的 revisions.json 并暂停自动更新。权重由原作者托管，使用和再分发请遵守各模型的许可。
 
 <!-- auto-catalog -->
-## 扩展模型目录 · 24 款
+## 扩展模型目录 · 29 款
 
 每周一从指定发布者中筛选近 14 天在 Hugging Face 建库的模型，按点赞数和下载量排序，每周最多新增 5 款，缺少合格模型时跳过。建库日期可能早于实际发布日期。
 
@@ -42,6 +42,11 @@ python models.py speech sample.wav
 
 | 模型 | 用途 | 许可 | 建库日期 | 收录日期 |
 |---|---|---|---|---|
+| [tencent/Qwen4-35B-A3B-DSpine2-b8](https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8) | 文本生成 | apache-2.0 | 2026-12-17 | 2026-12-21 |
+| [nvidia/Qwen4-35B-A3B-NVFP4](https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4) | 文本生成 | apache-2.0 | 2026-12-14 | 2026-12-21 |
+| [ibm-granite/granite-switch-4.2-preview](https://huggingface.co/ibm-granite/granite-switch-4.2-preview) | 文本生成 | apache-2.0 | 2026-12-14 | 2026-12-21 |
+| [allenai/molmoweb2_2B](https://huggingface.co/allenai/molmoweb2_2B) | 图文问答 | apache-2.0 | 2026-12-12 | 2026-12-21 |
+| [tencent/WePocketModel1.0-2B-MLX-4bit](https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit) | 图文问答 | apache-2.0 | 2026-12-09 | 2026-12-21 |
 | [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 图文问答 | mit | 2026-12-12 | 2026-12-17 |
 | [CohereLabs/cohere-transcribe-2.0-nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) | 语音转写 | apache-2.0 | 2026-12-04 | 2026-12-17 |
 | [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | 语音转写 | apache-2.0 | 2026-12-04 | 2026-12-17 |
